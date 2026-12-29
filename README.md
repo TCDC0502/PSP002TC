@@ -1,2 +1,0 @@
-# PSP002TC
-homework
